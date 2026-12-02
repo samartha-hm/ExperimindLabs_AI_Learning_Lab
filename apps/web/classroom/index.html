@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' data: blob:; media-src 'self' blob: mediastream:; frame-src 'self' https://www.youtube-nocookie.com https://www.youtube.com; connect-src 'self' data: blob:; img-src 'self' data: blob:;">
+  <meta name="application-name" content="Experimind AI Learning Lab">
+  <meta name="theme-color" content="#2563eb">
+  <title>Experimind AI Learning Lab — Innovation for Education (LKG to Class 8)</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACm0lEQVR4nO2bPUsEMRCGJ8OCloIKNqKV+NGIjaD+BhHsrP1Z1tbib/AsxcZTrBQbQQVLrZQV9lzDJplkJsmuuw8c3O7lJnnfTHazHwEYGBjoMyplZYv7d1/Usk/nq0naptoiOJchKqXw6fnZP9vXu8uT75ujhz+/fby8JTFCxRaui24SbzLBZoaUESqGcJNom3iXCSYzuEYgCIovhbvEc9Hr4B5nUFJ8SqRMULmE+xwDXNSHhe+QwFy9rosNFc/NhiJnyo+3x78bI16ssj1VJpTtpGYChlbWRkLahb6931bxFVX7qEMB/5P4EBMw5Xw+B672F9RA1N7/vDyghoTDSwhiaufM66BoQ0mlvo9wKShGVCaYzgqFREPq4h/HFxCbpfW9Sb0UE4IyYJHY+5X4FMJNRrhMsGUBchqQU3y9Xs7ww/945DfRpEuFpj+l92cWNkCK9+cb1lAwDYMCIiApXI9pMyLLDZGuU0hPe5t6f+30avL99mjLGcNWvowfkgXVxEi/UkSITF1M0za3PBeMGdzUeKn9EiD0HISegzGDmw54Uvs7kQG3WuNdYnzLcykgAb4iYouug9BzUDqg9FQ1dnyEnoP6jmqaSLmfZusl6Z7ixkx6NZhqOEiA0HPQ9iNnGOisHL/+fKTLUrDpwNRvaLmESQqn6FKmwlK3xULF3Z/MkcpxbodZh4DE2aBJlEsYpYwPrgcjyvbnGFkgCbf3S5xj3ceE1E+GuOK9DPAxIRUU8WwD2viQVOKhaIWiVtqllySo4r1mgjHOCrnFB0+F22pCSLvQp3Dd1baZEPqyJPpW1EYTOG+Kqq6+K8wVLnI5/JQxGyTEZ1svwEF6vYCCTCtGfGj9ipHQNUM2OrlmSKe3q8a6tG5wYAD6zTfDpKLQNNEeHwAAAABJRU5ErkJggg==">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#exp-main-view">Skip to main content</a>
+  <header class="exp-TopBar">
+    <div class="exp-TopBarInner">
+      <button type="button" class="exp-BrandLink" id="brand-home-btn" title="Experimind AI Learning Lab Home">
+        <img src="10_Brand_Assets/Experimind_Labs_Official_Logo.png" alt="Experimind Labs Official Logo" class="exp-LogoImg" id="brand-logo-img">
+      </button>
+
+      <nav class="exp-NavMenu" aria-label="Main navigation">
+        <button type="button" class="exp-NavBtn" data-top-route="home">Classes</button>
+        <button type="button" class="exp-NavBtn" data-top-route="resources">Resources</button>
+        <button type="button" class="exp-NavBtn" data-top-route="progress">Progress</button>
+      </nav>
+
+      <div class="exp-UtilityCluster">
+        <div class="exp-ZoomControls" id="header-zoom-controls" title="Display Zoom Level (Click - / + to adjust or label to reset)">
+          <button type="button" class="exp-ZoomBtn" id="zoom-out-btn" title="Zoom Out (Ctrl -)">−</button>
+          <button type="button" class="exp-ZoomLabel" id="zoom-level-label" title="Click to Reset to Default 100%">🔍 100%</button>
+          <button type="button" class="exp-ZoomBtn" id="zoom-in-btn" title="Zoom In (Ctrl +)">+</button>
+        </div>
+        <button type="button" class="exp-TogglePill" id="header-sound-btn">🔇 Sound: Off</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="exp-MainContainer" id="exp-main-view" tabindex="-1"></main>
+
+  
+  <script src="src/config/brand.js"></script>
+  <script src="src/data/curriculum80.js"></script>
+  <script src="src/data/externalPlatforms.js"></script>
+  <script src="src/data/videoHub.js"></script>
+  <script src="src/data/referenceBooks.js"></script>
+  <script src="src/audio/soundEngine.js"></script>
+  <script src="src/simulators/playgrounds.js"></script>
+  <script src="src/simulators/engines.js"></script>
+  <script src="src/vision/visionLab.js"></script>
+  <script src="src/videoPlayer.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

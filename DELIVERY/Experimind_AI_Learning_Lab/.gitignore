@@ -1,0 +1,12 @@
+# OS & Editor Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Large Binary Installers (>100MB exceeds GitHub push limits; kept locally on USB drive)
+*.exe
+10_Brand_Assets/*_Original_Square.png
+

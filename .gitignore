@@ -1,12 +1,32 @@
-# OS & Editor Files
-Thumbs.db
-Desktop.ini
-.DS_Store
-.vscode/
-.idea/
-*.log
+__pycache__/
+*.pyc
+.venv/
+.env
+*.lic
+*.pem
+!experimind_public.pem
+state/
+/models/
+.test-work/
+.pytest_cache/
+release/
+apps/api/app/release_assets.py
+node_modules/
+.next/
+out/
+*.tsbuildinfo
 
-# Large Binary Installers (>100MB exceeds GitHub push limits; kept locally on USB drive)
-*.exe
-10_Brand_Assets/*_Original_Square.png
 
+.staging-keys/
+/data/models/
+/dist/
+
+.production-keys/
+Experimind_Admin_USB/
+*.labkey
+
+/Experimind_Install_USB/
+/Experimind_Classroom_USB/
+/seal-work/
+/.zig-rebuild/
+*.dpapi
